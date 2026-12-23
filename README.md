@@ -28,7 +28,3 @@ Lightweight desktop widgets for Windows: clock, weather, system monitor and cale
 A black window flashed on your screen. What was it? Rastro sits in the tray and tells you which program opened it and why.
 
 **Rust · egui · ETW** · [Download](https://github.com/magthx/Rastro/releases/latest)
-
-## Tech Stack
-
-<img src="https://skillicons.dev/icons?i=rust,ts,js,react,astro,tailwind,html,css,nodejs,express,git,github" alt="Rust, TypeScript, JavaScript, React, Astro, Tailwind CSS, HTML, CSS, Node.js, Express, Git, GitHub" />
