@@ -2,9 +2,9 @@
 
 # Dylan Magallón
 
-**Full Stack Developer · Founder of [Kivo Studio](https://kivostudio.mx)**
+**Software Engineer · Founder of [Kivo Studio](https://kivostudio.mx)**
 
-I build web applications and business automations, and small native Windows tools in Rust.
+I design and build software end to end, turning real problems into reliable products.
 
 Open to collaborations and new projects.
 
