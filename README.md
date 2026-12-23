@@ -14,32 +14,28 @@ Building fast, scalable web applications and automating workflows for businesses
 
 ## About
 
-Software engineer in training focused on clean frontends, robust backends and measurable performance. I build products end to end, from interface to API, with an emphasis on maintainable code and real business impact.
+Software engineer in training. I build web applications and business automations at [Kivo Studio](https://kivostudio.mx), and small native Windows tools in Rust.
 
-**Currently deepening:** Astro for high-performance content sites, TypeScript and software architecture.
+## Featured Projects
 
-## Kivo Studio
+### [Mote](https://github.com/magthx/Mote)
 
-<table>
-  <tr>
-    <td width="170" align="center">
-      <img src="./kivo_logo.png" width="130" alt="Kivo Studio logo" />
-    </td>
-    <td>
-      <b><a href="https://kivostudio.mx">Kivo Studio</a></b> is the software studio I founded to turn business challenges into working products.
-      <ul>
-        <li>High-performance web applications</li>
-        <li>Workflow automation for operations teams</li>
-        <li>Software that helps startups and local businesses scale</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+Lightweight desktop widgets for Windows: clock, weather, system monitor and calendar, with a visual editor and skins.
+
+**Rust · Win32 · Direct2D** · [Download](https://github.com/magthx/Mote/releases/latest)
+
+<a href="https://github.com/magthx/Mote"><img src="https://raw.githubusercontent.com/magthx/Mote/HEAD/docs/screenshot.png" width="600" alt="Mote widgets on a Windows desktop" /></a>
+
+### [Rastro](https://github.com/magthx/Rastro)
+
+A black window flashed on your screen. What was it? Rastro sits in the tray and tells you which program opened it and why.
+
+**Rust · egui · ETW** · [Download](https://github.com/magthx/Rastro/releases/latest)
 
 ## Tech Stack
 
-**Frontend**<br>
-<img src="https://skillicons.dev/icons?i=ts,js,react,astro,tailwind,html,css" alt="TypeScript, JavaScript, React, Astro, Tailwind CSS, HTML, CSS" />
+**Languages & Frontend**<br>
+<img src="https://skillicons.dev/icons?i=rust,ts,js,react,astro,tailwind,html,css" alt="Rust, TypeScript, JavaScript, React, Astro, Tailwind CSS, HTML, CSS" />
 
 **Backend & Tooling**<br>
 <img src="https://skillicons.dev/icons?i=nodejs,express,git,github" alt="Node.js, Express, Git, GitHub" />
