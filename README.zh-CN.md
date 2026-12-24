@@ -17,13 +17,13 @@
 
 ## 精选项目
 
-### [Mote](https://github.com/magthx/Mote)
+### [skillpurge](https://github.com/magthx/skillpurge)
 
-轻量的 Windows 桌面小部件：时钟、天气、系统监控和日历，带可视化编辑器和皮肤。
+关闭 Claude Code 从未使用过的技能、MCP 服务器和插件。
 
-**Rust · Win32 · Direct2D** · [下载](https://github.com/magthx/Mote/releases/latest)
+**Rust · Windows · Linux · macOS** · [下载](https://github.com/magthx/skillpurge/releases/latest)
 
-<a href="https://github.com/magthx/Mote"><img src="https://raw.githubusercontent.com/magthx/Mote/HEAD/docs/screenshot.png" width="480" alt="Windows 桌面上的 Mote 小部件" /></a>
+<a href="https://github.com/magthx/skillpurge"><img src="https://raw.githubusercontent.com/magthx/skillpurge/HEAD/assets/demo.gif" width="480" alt="skillpurge 在终端中关闭未使用的技能" /></a>
 
 ### [Sobra](https://github.com/magthx/Sobra)
 

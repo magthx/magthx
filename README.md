@@ -15,13 +15,13 @@ Open to collaborations and new projects.
 
 ## Featured Projects
 
-### [Mote](https://github.com/magthx/Mote)
+### [skillpurge](https://github.com/magthx/skillpurge)
 
-Lightweight desktop widgets for Windows: clock, weather, system monitor and calendar, with a visual editor and skins.
+Turn off the skills, MCP servers and plugins your Claude Code never uses.
 
-**Rust · Win32 · Direct2D** · [Download](https://github.com/magthx/Mote/releases/latest)
+**Rust · Windows · Linux · macOS** · [Download](https://github.com/magthx/skillpurge/releases/latest)
 
-<a href="https://github.com/magthx/Mote"><img src="https://raw.githubusercontent.com/magthx/Mote/HEAD/docs/screenshot.png" width="480" alt="Mote widgets on a Windows desktop" /></a>
+<a href="https://github.com/magthx/skillpurge"><img src="https://raw.githubusercontent.com/magthx/skillpurge/HEAD/assets/demo.gif" width="480" alt="skillpurge turning off unused skills in a terminal" /></a>
 
 ### [Sobra](https://github.com/magthx/Sobra)
 
