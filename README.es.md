@@ -30,3 +30,5 @@ Apaga las skills, servidores MCP y plugins que tu Claude Code nunca usa.
 Encuentra y detiene los procesos de desarrollo que dejan abiertos los agentes de IA: servidores MCP, servidores de desarrollo y navegadores headless.
 
 **Rust · Windows · Linux · macOS** · [Descargar](https://github.com/magthx/Sobra/releases/latest)
+
+<a href="https://github.com/magthx/Sobra"><img src="https://raw.githubusercontent.com/magthx/Sobra/HEAD/assets/demo.gif" width="480" alt="sobra muestra dos procesos abandonados y los detiene" /></a>

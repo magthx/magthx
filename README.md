@@ -28,3 +28,5 @@ Turn off the skills, MCP servers and plugins your Claude Code never uses.
 Find and stop the dev processes AI coding agents leave behind: MCP servers, dev servers and headless browsers.
 
 **Rust · Windows · Linux · macOS** · [Download](https://github.com/magthx/Sobra/releases/latest)
+
+<a href="https://github.com/magthx/Sobra"><img src="https://raw.githubusercontent.com/magthx/Sobra/HEAD/assets/demo.gif" width="480" alt="sobra listing two leftover processes and stopping them" /></a>

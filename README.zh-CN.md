@@ -30,3 +30,5 @@
 查找并停止 AI 编程代理遗留的开发进程：MCP 服务器、开发服务器和无头浏览器。
 
 **Rust · Windows · Linux · macOS** · [下载](https://github.com/magthx/Sobra/releases/latest)
+
+<a href="https://github.com/magthx/Sobra"><img src="https://raw.githubusercontent.com/magthx/Sobra/HEAD/assets/demo.gif" width="480" alt="sobra 列出两个残留进程并停止它们" /></a>
