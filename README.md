@@ -23,8 +23,8 @@ Lightweight desktop widgets for Windows: clock, weather, system monitor and cale
 
 <a href="https://github.com/magthx/Mote"><img src="https://raw.githubusercontent.com/magthx/Mote/HEAD/docs/screenshot.png" width="480" alt="Mote widgets on a Windows desktop" /></a>
 
-### [Rastro](https://github.com/magthx/Rastro)
+### [Sobra](https://github.com/magthx/Sobra)
 
-A black window flashed on your screen. What was it? Rastro sits in the tray and tells you which program opened it and why.
+Find and stop the dev processes AI coding agents leave behind: MCP servers, dev servers and headless browsers.
 
-**Rust · egui · ETW** · [Download](https://github.com/magthx/Rastro/releases/latest)
+**Rust · Windows · Linux · macOS** · [Download](https://github.com/magthx/Sobra/releases/latest)

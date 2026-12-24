@@ -25,8 +25,8 @@
 
 <a href="https://github.com/magthx/Mote"><img src="https://raw.githubusercontent.com/magthx/Mote/HEAD/docs/screenshot.png" width="480" alt="Windows 桌面上的 Mote 小部件" /></a>
 
-### [Rastro](https://github.com/magthx/Rastro)
+### [Sobra](https://github.com/magthx/Sobra)
 
-屏幕上闪过一个黑色窗口，那是什么？Rastro 常驻系统托盘，告诉你是哪个程序打开了它，以及原因。
+查找并停止 AI 编程代理遗留的开发进程：MCP 服务器、开发服务器和无头浏览器。
 
-**Rust · egui · ETW** · [下载](https://github.com/magthx/Rastro/releases/latest)
+**Rust · Windows · Linux · macOS** · [下载](https://github.com/magthx/Sobra/releases/latest)

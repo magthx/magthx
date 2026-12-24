@@ -25,8 +25,8 @@ Widgets de escritorio ligeros para Windows: reloj, clima, monitor del sistema y 
 
 <a href="https://github.com/magthx/Mote"><img src="https://raw.githubusercontent.com/magthx/Mote/HEAD/docs/screenshot.png" width="480" alt="Widgets de Mote en un escritorio de Windows" /></a>
 
-### [Rastro](https://github.com/magthx/Rastro)
+### [Sobra](https://github.com/magthx/Sobra)
 
-Una ventana negra parpadeó en tu pantalla. ¿Qué era? Rastro vive en la bandeja y te dice qué programa la abrió y por qué.
+Encuentra y detiene los procesos de desarrollo que dejan abiertos los agentes de IA: servidores MCP, servidores de desarrollo y navegadores headless.
 
-**Rust · egui · ETW** · [Descargar](https://github.com/magthx/Rastro/releases/latest)
+**Rust · Windows · Linux · macOS** · [Descargar](https://github.com/magthx/Sobra/releases/latest)
