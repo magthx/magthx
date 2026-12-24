@@ -2,6 +2,8 @@
 
 # Dylan Magallón
 
+English | [Español](https://github.com/magthx/magthx/blob/main/README.es.md) | [简体中文](https://github.com/magthx/magthx/blob/main/README.zh-CN.md)
+
 **Software Engineer · Founder of [Kivo Studio](https://kivostudio.mx)**
 
 I design and build software end to end, turning real problems into reliable products.
